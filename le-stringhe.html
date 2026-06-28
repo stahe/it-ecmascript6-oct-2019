@@ -12,10 +12,10 @@
         <meta name="author" content="Serge Tahé">
       
       
-        <link rel="canonical" href="https://stahe.github.io/it-ecmascript6-oct-2019/stringhe.html">
+        <link rel="canonical" href="https://stahe.github.io/it-ecmascript6-oct-2019/le-stringhe.html">
       
       
-        <link rel="prev" href="oggetti-letterali.html">
+        <link rel="prev" href="gli-oggetti-letterali.html">
       
       
         <link rel="next" href="espressioni-regolari.html">
@@ -29,7 +29,7 @@
     
     
       
-        <title>6. Stringhe - Introduzione a ECMASCRIPT 6 attraverso esempi</title>
+        <title>6. Le stringhe - Introduzione a ECMASCRIPT 6 attraverso esempi</title>
       
     
     
@@ -56,6 +56,8 @@
     
     
       <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
     
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -92,7 +94,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#6-stringhe" class="md-skip">
+        <a href="#6-le-stringhe" class="md-skip">
           Skip to content
         </a>
       
@@ -128,7 +130,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              6. Stringhe
+              6. Le stringhe
             
           </span>
         </div>
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configurazione-di-un-ambiente-di-sviluppo.html" class="md-nav__link">
+      <a href="installazione-di-un-ambiente-di-lavoro.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configurazione di un ambiente di sviluppo
+    2. Installazione di un ambiente di lavoro
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nozioni-di-base-su-javascript.html" class="md-nav__link">
+      <a href="le-basi-di-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Nozioni di base su JavaScript
+    3. Le basi di JavaScript
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="tabelle.html" class="md-nav__link">
+      <a href="le-tabelle.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Tabelle
+    4. Le tabelle
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="oggetti-letterali.html" class="md-nav__link">
+      <a href="gli-oggetti-letterali.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Oggetti letterali
+    5. Gli oggetti letterali
   
 
     
@@ -454,7 +456,7 @@
   <span class="md-ellipsis">
     
   
-    6. Stringhe
+    6. Le stringhe
   
 
     
@@ -465,14 +467,14 @@
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="stringhe.html" class="md-nav__link md-nav__link--active">
+      <a href="le-stringhe.html" class="md-nav__link md-nav__link--active">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Stringhe
+    6. Le stringhe
   
 
     
@@ -659,14 +661,14 @@
   
   
     <li class="md-nav__item">
-      <a href="moduli-es6.html" class="md-nav__link">
+      <a href="i-moduli-es6.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Moduli ES6
+    10. I moduli ES6
   
 
     
@@ -713,14 +715,14 @@
   
   
     <li class="md-nav__item">
-      <a href="funzioni-http-di-javascript.html" class="md-nav__link">
+      <a href="le-funzioni-http-di-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Funzioni HTTP di JavaScript
+    12. Le funzioni HTTP di JavaScript
   
 
     
@@ -740,14 +742,14 @@
   
   
     <li class="md-nav__item">
-      <a href="classi.html" class="md-nav__link">
+      <a href="le-classi.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Classi
+    13. Le classi
   
 
     
@@ -767,14 +769,14 @@
   
   
     <li class="md-nav__item">
-      <a href="client-http-javascript-del-servizio-di-calcolo-delle-imposte.html" class="md-nav__link">
+      <a href="clienti-http-javascript-del-servizio-di-calcolo-delle-imposte.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Client HTTP JavaScript del servizio di calcolo delle imposte
+    14. Clienti HTTP Javascript del servizio di calcolo delle imposte
   
 
     
@@ -807,32 +809,32 @@
   
 
 
-<p><a id="refheadingtoc2042253980233556"></a></p>
-<h1 id="6-stringhe">6. <span style="color: #365f91">Stringhe</span></h1>
-<p>Le stringhe JavaScript sono molto simili a quelle in PHP.</p>
-<p><img src="images/10000000000000C9000001318D77205E.png" width="81" height="122" style="width:2.133cm;height:3.237cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C9000001318D77205E.png" /></p>
-<p><a id="refheadingtoc2042273980233556"></a></p>
+<p><span id="refheadingtoc2042253980233556" name="refheadingtoc2042253980233556" class="odt-bookmark-anchor"></span></p>
+<h1 id="6-le-stringhe">6. <span style="color: #365f91">Le stringhe</span></h1>
+<p>Le stringhe di caratteri di JavaScript sono molto simili a quelle di PHP.</p>
+<p><img src="images/10000000000000C9000001318D77205E.png" width="81" height="122" style="width:2.133cm;height:3.23cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000C9000001318D77205E.png" /></p>
+<p><span id="refheadingtoc2042273980233556" name="refheadingtoc2042273980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="61-script-str-01">6.1. <span style="color: #4f81bd"><strong>script</strong> [str-01]</span></h2>
-<p>La prima cosa da capire è che, una volta creata, una stringa non può più essere modificata. Esistono molti metodi per creare una nuova stringa a partire da quella originale, ma la stringa originale rimane invariata. Inoltre, una stringa può essere di due tipi:</p>
+<p>La prima cosa da comprendere è che, una volta creata, una stringa non è più modificabile. Esistono numerosi metodi per generare una nuova stringa a partire da quella iniziale, ma quest’ultima rimane sempre invariata. Inoltre, una stringa di caratteri può essere di due tipi:</p>
 <ul>
-  <li><b>[string] </b>quando viene inizializzata con un letterale stringa;
+  <li><b>[string] </b>quando viene inizializzata con una stringa letterale;
   </li>
-  <li><b>[object] </b>quando viene creata come istanza della classe<b> [String]</b>;
+  <li><b>[object] </b>quando viene creata come istanza della classe <b>[String]</b>;
   </li>
 </ul>
 
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// strings are read-only (cannot be modified)</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// a chain</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// le stringhe sono di sola lettura (non è possibile modificarle)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// una stringa</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> chaîne1 = </span><span style="color:#a31515">&quot;abcd &quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// type</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// tipo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;typeof(chaîne1)=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (chaîne1));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// character n° 2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// carattere n. 2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;chaîne1</span><span style="font-weight:bold;color:#a31515">[2]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, chaîne1</span><span style="font-weight:bold;color:#000000">[2]</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// causes an error</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// genera un errore</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">chaîne1</span><span style="font-weight:bold;color:#000000">[2]</span><span style="color:#000000"> = </span><span style="color:#a31515">&quot;0&quot;</span><span style="color:#000000">;</span></span></span>
 </code></pre></div>
 
@@ -847,36 +849,36 @@
 <span class="odt-code-line"><span class="odt-code-line-content">at Generator.next (&lt;anonymous&gt;)</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc2042293980233556"></a></p>
+<p><span id="refheadingtoc2042293980233556" name="refheadingtoc2042293980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="62-script-str-02">6.2. <span style="color: #4f81bd"><strong>script</strong> [str-02]</span></h2>
-<p>Questo script dimostra che una stringa può essere costruita in due modi.</p>
+<p>Questo script mostra che è possibile costruire una stringa di caratteri in due modi.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// strings can be of two types</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// a literal string</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// le stringhe possono essere di due tipi</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// una stringa letterale</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> chaîne1 = </span><span style="color:#a31515">&quot;abcd &quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// type</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// tipo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;typeof(chaîne1)=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (chaîne1));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// string instance</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// istanza di String</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> chaîne2 = </span><span style="color:#0000ff">new</span><span style="color:#000000"> String(</span><span style="color:#a31515">&quot;xyzt&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// type</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// tipo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;typeof(chaîne2)=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (chaîne2));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// other entry (without new) - type [string] not [object]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// altra notazione (senza new) – tipo [string] e non [object]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> chaîne3 = String(</span><span style="color:#a31515">&quot;12 34&quot;</span><span style="color:#000000">);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// type</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// tipo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;typeof(chaîne3)=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (chaîne3));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// type [string] and type [object] offer the same methods, those of the String class</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// il tipo [string] e il tipo [object] offrono gli stessi metodi, quelli della classe String</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;chaîne1.length=&quot;</span><span style="color:#000000">, chaîne1.length);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;chaîne2.length=&quot;</span><span style="color:#000000">, chaîne2.length);</span></span></span>
 </code></pre></div>
 
 <p><strong>Commenti</strong></p>
 <ul>
-  <li>riga 6: il metodo standard per definire una stringa. <b>[string1] </b>sarà di tipo <b>[string]</b>;
+  <li>riga 6: il metodo usuale per definire una stringa. <b>[chaîne1] </b>sarà di tipo <b>[string]</b>;
   </li>
-  <li>riga 10: una stringa può essere costruita utilizzando il costruttore della classe<b> [String]</b>. <b>[string2] </b>sarà di tipo <b>[object]</b>;
+  <li>riga 10: è possibile creare una stringa utilizzando il costruttore della classe <b>[String]</b>. <b>[chaîne2] </b>sarà di tipo <b>[object]</b>;
   </li>
 </ul>
 
@@ -891,22 +893,22 @@
 </code></pre></div>
 
 <p>Il tipo <strong>[string]</strong> beneficia dei metodi della classe <strong>[String]</strong>.</p>
-<p><a id="refheadingtoc2042313980233556"></a></p>
+<p><span id="refheadingtoc2042313980233556" name="refheadingtoc2042313980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="63-script-str-03">6.3. <span style="color: #4f81bd"><strong>script</strong> [str-03]</span></h2>
-<p>Questo script visualizza una stringa specifica con interpolazione delle variabili.</p>
+<p>Questo script mostra una stringa specifica con interpolazione di variabili.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// chain</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// stringa</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> chaîne = </span><span style="color:#a31515">&quot;Introduction à Javascript par l&#x27;exemple&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// chain with variable interpolation</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// stringa con interpolazione di variabili</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> str = </span><span style="color:#a31515">`</span><span style="font-weight:bold;color:#a31515">[${chaîne}]</span><span style="color:#a31515">.substr(3, 2)=`</span><span style="color:#000000"> + chaîne.substr(3, 2)</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(str);</span></span>
 </code></pre></div>
 
 <p><strong>Commenti</strong></p>
 <ul>
-  <li>riga 6: è possibile avere stringhe contenenti espressioni ${variabile} che vengono sostituite dal valore della variabile. Questo segue la stessa logica delle variabili $ nelle stringhe PHP. Si noti la sintassi di tale stringa: è racchiusa tra backtick (AltGr-7 su una tastiera francese);
+  <li>riga 6: è possibile avere stringhe contenenti espressioni ${variabile} che vengono sostituite dal valore della variabile. Si tratta della stessa logica delle variabili $ nelle stringhe PHP. Si noti la notazione di una stringa di questo tipo: è racchiusa tra «backstick» o apostrofo inverso (AltGr-7 su una tastiera francese);
   </li>
 </ul>
 
@@ -916,75 +918,75 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">[Introduction à Javascript par l&#x27;exemple]</span>.substr(3, 2)=ro</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc2042333980233556"></a></p>
+<p><span id="refheadingtoc2042333980233556" name="refheadingtoc2042333980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="64-script-str-04">6.4. <span style="color: #4f81bd"><strong>script</strong> [str-04]</span></h2>
-<p>La stringa con interpolazione delle variabili è ancora insufficiente. Non è possibile sostituire una variabile con un&#x27;espressione nell&#x27;espressione ${variable}. Per chi ha programmato in C, non c&#x27;è niente di meglio delle funzioni <strong>[printf, sprintf]</strong> per scrivere o costruire stringhe formattate. Centinaia di sviluppatori hanno creato migliaia di pacchetti JavaScript, formando un vasto ecosistema. Quando si ha un&#x27;esigenza che non è soddisfatta in modo nativo da JavaScript, è il momento di cercare un pacchetto che la soddisfi. Per farlo, utilizziamo il gestore di pacchetti <strong>[npm]</strong>. Dispone di un&#x27;opzione <strong>[search]</strong> che consente di cercare una stringa all&#x27;interno delle descrizioni dei pacchetti. <strong>[npm]</strong> restituisce un elenco di pacchetti corrispondenti alla ricerca. Cercheremo quindi la stringa <strong>[sprintf]</strong> nelle descrizioni dei pacchetti:</p>
-<p><img src="images/10000000000008B9000002C23DAD22B5.png" width="670" height="212" style="width:17.722cm;height:5.604cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000008B9000002C23DAD22B5.png" /></p>
+<p>La stringa con interpolazione delle variabili rimane insufficiente. Infatti, non è possibile sostituire la variabile con un’espressione all’interno dell’espressione ${variable}. Per chi ha programmato in C, non c’è nulla di paragonabile alle funzioni <strong>[printf, sprintf]</strong> per scrivere o costruire stringhe formattate. Centinaia di sviluppatori hanno creato migliaia di pacchetti JavaScript che formano un ecosistema immenso. Quando si ha un’esigenza che JavaScript non soddisfa in modo nativo, è il momento di cercare un pacchetto che la soddisfi. A tal fine utilizziamo il gestore di pacchetti <strong>[npm]</strong>. Quest’ultimo dispone di un’opzione <strong>[search]</strong> che consente di cercare una stringa di caratteri nella descrizione dei pacchetti. <strong>[npm]</strong> restituisce l’elenco dei pacchetti che soddisfano la ricerca. Cercheremo quindi la stringa <strong>[sprintf]</strong> nella descrizione dei pacchetti:</p>
+<p><img src="images/10000000000008B9000002C23DAD22B5.png" width="670" height="212" style="width:17.722cm;height:5.6cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000008B9000002C23DAD22B5.png" /></p>
 <ul>
-  <li>nella colonna <b>[4]</b>, le parole chiave dei pacchetti nella colonna <b>[3]</b>;
+  <li>nella colonna <b>[4]</b>, le parole chiave dei pacchetti della colonna <b>[3]</b>;
   </li>
-  <li>nella colonna <b>[5]</b>, le descrizioni dei pacchetti nella colonna <b>[3]</b>;
+  <li>nella colonna <b>[5]</b>, la descrizione dei pacchetti della colonna <b>[3]</b>;
   </li>
 </ul>
 
-<p>Il passo successivo è andare sul sito web <strong>di [npm]</strong>, <strong>[https://www.npmjs.com/]</strong>, e leggere le descrizioni dei pacchetti:</p>
+<p>Il passo successivo consiste nell’accedere al sito dello strumento <strong>[npm]</strong>, <strong>[https://www.npmjs.com/]</strong> e leggere la descrizione dei pacchetti:</p>
 <p><img src="images/100000000000069700000427F84A598B.png" width="422" height="266" style="width:11.16cm;height:7.033cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000069700000427F84A598B.png" /></p>
-<p>In <strong>[3]</strong>, esaminiamo l&#x27;elenco dei pacchetti e ne selezioniamo uno.</p>
-<p><img src="images/1000000000000485000002026D3D5A42.png" width="347" height="154" style="width:9.179cm;height:4.078cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000485000002026D3D5A42.png" /></p>
-<p>Nella descrizione del pacchetto troverete le istruzioni per l&#x27;installazione e l&#x27;utilizzo:</p>
-<p><img src="images/10000000000004970000034CF10EC898.png" width="294" height="211" style="width:7.772cm;height:5.583cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004970000034CF10EC898.png" /></p>
-<p>Installiamo il pacchetto <strong>[sprintf-js]</strong> in un terminale <strong>[VSCode]</strong>:</p>
-<p><img src="images/1000000000000558000001CE1C9B1593.png" width="410" height="139" style="width:10.86cm;height:3.667cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000558000001CE1C9B1593.png" /></p>
-<p>Questa installazione modificherà il file <strong>[package.json]</strong> che si trova nella directory principale della cartella <strong>[javascript] [2]</strong>:</p>
-<p><img src="images/100000000000026B000001AB5E547E08.png" width="248" height="171" style="width:6.549cm;height:4.517cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000026B000001AB5E547E08.png" /></p>
-<p>Come mostrato sopra, il pacchetto è stato installato in <strong>[dependencies]</strong>, ovvero i pacchetti necessari per l&#x27;esecuzione del progetto. Ricorda che i pacchetti necessari solo durante lo sviluppo del progetto vengono inseriti in <strong>[devDependencies]</strong>. Questi non vengono utilizzati in fase di esecuzione. Questa distinzione è importante quando si crea la versione finale del progetto per la distribuzione in produzione. Sono disponibili strumenti per:</p>
+<p>In <strong>[3]</strong>, si esamina l’elenco dei pacchetti e se ne sceglie uno.</p>
+<p><img src="images/1000000000000485000002026D3D5A42.png" width="347" height="154" style="width:9.179cm;height:4.082cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000485000002026D3D5A42.png" /></p>
+<p>Nella descrizione del pacchetto si trovano le informazioni per installarlo e utilizzarlo:</p>
+<p><img src="images/10000000000004970000034CF10EC898.png" width="294" height="211" style="width:7.772cm;height:5.579cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000004970000034CF10EC898.png" /></p>
+<p>Installiamo il pacchetto <strong>[sprintf-js]</strong> in un terminale di <strong>[VSCode]</strong>:</p>
+<p><img src="images/1000000000000558000001CE1C9B1593.png" width="410" height="139" style="width:10.86cm;height:3.671cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000558000001CE1C9B1593.png" /></p>
+<p>Questa installazione modificherà il file <strong>[package.json]</strong> situato nella directory principale di <strong>[javascript] [2]</strong>:</p>
+<p><img src="images/100000000000026B000001AB5E547E08.png" width="248" height="171" style="width:6.549cm;height:4.523cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000026B000001AB5E547E08.png" /></p>
+<p>Come si vede sopra, il pacchetto è stato installato in <strong>[dependencies]</strong>, ovvero nei pacchetti necessari all’esecuzione del progetto. Si ricorda che i pacchetti necessari vengono inseriti in <strong>[devDependencies]</strong> solo durante lo sviluppo del progetto. Non vengono utilizzati durante l’esecuzione. Questa differenza è importante quando si deve creare la versione finale del progetto per la sua messa in produzione. Esistono strumenti per:</p>
 <ul>
-  <li>unire tutti i file JavaScript necessari per l&#x27;esecuzione in un unico file. I pacchetti in <b>[devDependencies] </b>non vengono quindi inclusi in questo file finale;
+  <li>raggruppare tutti i file jS necessari all’esecuzione in un unico file. I pacchetti <b>[devDependencies] </b>non sono quindi inclusi in questo file finale;
   </li>
-  <li>minimizzarlo, ovvero ridurne le dimensioni il più possibile. Per farlo, ad esempio, vengono rimossi tutti i commenti;
+  <li>minimizzarlo, ovvero ridurne le dimensioni il più possibile. A tal fine, ad esempio, vengono eliminati tutti i commenti;
   </li>
-  <li>&quot;offuscare&quot; il codice per renderlo di difficile comprensione. Ad esempio, le variabili rate, salary e tax saranno sostituite dalle variabili a, b e c;
+  <li>«oscurare» il codice per renderlo di difficile comprensione. Ad esempio, le variabili tasso, stipendio, imposta saranno sostituite dalle variabili a, b, c;
   </li>
-  <li>eseguire altre ottimizzazioni;
+  <li>effettuare altre ottimizzazioni;
   </li>
 </ul>
 
-<p>Questa ottimizzazione del file finale di un progetto JavaScript viene utilizzata nella programmazione web. Un&#x27;applicazione web può dipendere da un gran numero di file JavaScript. Il caricamento di questi file in un browser può rallentare la visualizzazione della prima pagina dell&#x27;applicazione. L&#x27;ottimizzazione sopra descritta mira a migliorare questo tempo di caricamento. Se gli utenti trovano il tempo di caricamento troppo lungo, l&#x27;applicazione non verrà utilizzata.</p>
-<p>Ora che abbiamo il pacchetto <strong>[sprintf-js]</strong>, dobbiamo utilizzarlo. Questo è lo script <strong>[str-04]</strong>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// use of an external package to provide the sprintf function</span></span>
+<p>Questa ottimizzazione del file finale di un progetto jS viene utilizzata nella programmazione web. Un’applicazione web può dipendere da un numero molto elevato di file JavaScript. Il loro caricamento da parte di un browser può rallentare la visualizzazione della prima pagina dell’applicazione. L’ottimizzazione precedente mira a migliorare questo tempo di caricamento. Se il tempo di caricamento viene ritenuto troppo lungo dagli utenti, l’applicazione non verrà utilizzata.</p>
+<p>Ora che disponiamo del pacchetto <strong>[sprintf-js]</strong>, dobbiamo utilizzarlo. Si tratta dello script <strong>[str-04]</strong>:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilizzo di un pacchetto esterno per disporre della funzione sprintf</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> { sprintf } </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;sprintf-js&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// chain</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// stringa</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> chaîne = </span><span style="color:#a31515">&quot;Introduction à Javascript par l&#x27;exemple&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// method</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// metodo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.substr(3,2)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.substr(3, 2)));</span></span></span>
 </code></pre></div>
 
-<p>Con ECMAScript 6, usiamo la parola chiave <strong>[import]</strong> per <strong>importare</strong> un oggetto esportato da un pacchetto. Per scoprire cosa esporta il pacchetto, puoi dare un&#x27;occhiata al suo codice:</p>
-<p><img src="images/100000000000060D0000015281E8D3FA.png" width="620" height="135" style="width:16.392cm;height:3.577cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000060D0000015281E8D3FA.png" /></p>
+<p>Con ECMAScript 6, si utilizza la parola chiave <strong>[import]</strong> per <strong>importare</strong> un oggetto esportato da un pacchetto. Per sapere cosa esporta il pacchetto, è possibile consultare il suo codice:</p>
+<p><img src="images/100000000000060D0000015281E8D3FA.png" width="620" height="135" style="width:16.392cm;height:3.581cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/100000000000060D0000015281E8D3FA.png" /></p>
 <ul>
-  <li>in <b>[1]</b>, fare clic con il tasto destro del mouse sul pacchetto importato;
+  <li>in <b>[1]</b>, clic destro sul pacchetto importato;
   </li>
-  <li>in <b>[2]</b>, vogliamo vedere la sua definizione;
+  <li>in <b>[2]</b>, si desidera visualizzarne la definizione;
   </li>
-  <li>in <b>[3-4]</b>, vediamo che il pacchetto esporta una funzione chiamata <b>[sprintf]</b>;
+  <li>in <b>[3-4]</b>, si vede che il pacchetto esporta una funzione denominata <b>[sprintf]</b>;
   </li>
 </ul>
 
-<p>La funzione <strong>[sprintf]</strong> del pacchetto <strong>[sprintf-js]</strong> viene importata utilizzando la seguente istruzione:</p>
+<p>La funzione <strong>[sprintf]</strong> del pacchetto <strong>[sprintf-js]</strong> viene importata con l&#x27;istruzione:</p>
 <div class="odt-code-rich" data-linenums="false" style="counter-reset: odtline 0;"><pre><code class="language-python">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> { sprintf } </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;sprintf-js&#x27;</span><span style="color:#000000">;</span></span></span>
 </code></pre></div>
 
 <p>Il codice completo:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// use of an external package to provide the sprintf function</span></span>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilizzo di un pacchetto esterno per disporre della funzione sprintf</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> { sprintf } </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;sprintf-js&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// chain</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// stringa</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> chaîne = </span><span style="color:#a31515">&quot;Introduction à Javascript par l&#x27;exemple&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// method</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// metodo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.substr(3,2)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.substr(3, 2)));</span></span></span>
 </code></pre></div>
 
@@ -994,7 +996,7 @@
 <span class="odt-code-line"><span class="odt-code-line-content">c:\Temp\19-09-01\javascript\strings\str-04.js:3</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">import { sprintf } from &#x27;sprintf-js&#x27;;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">^</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">SyntaxError: Unexpected token {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">at new Script (vm.js:79:7)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">at createScript (vm.js:251:10)</span></span>
@@ -1002,49 +1004,49 @@
 <span class="odt-code-line"><span class="odt-code-line-content">at Module._compile (internal/modules/cjs/loader.js:657:28)</span></span>
 </code></pre></div>
 
-<p>Riga 3: L&#x27;istruzione <strong>[import]</strong> non è riconosciuta. Questo perché la versione 10.15.1 di <strong>[node.js]</strong> utilizzata in questo corso (settembre 2019) non supporta ancora lo standard ECMAScript per l&#x27;importazione di pacchetti chiamati moduli. Nel 2019, <strong>[node.js]</strong> supporta uno standard di moduli chiamato CommonJS. L&#x27;integrazione dei moduli ECMAScript da parte di <strong>[node.js]</strong> è prevista per il 2020. Ancora una volta, gli sviluppatori si sono attivati e hanno creato pacchetti che consentono l&#x27;uso dei moduli ES6 con <strong>[node.js]</strong> già da ora (2019).</p>
-<p>Useremo un pacchetto chiamato <strong>[esm]</strong> (ECMAScript Modules). Lo installiamo in un terminale per il progetto <strong>[javascript]</strong>:</p>
-<p><img src="images/10000000000005560000017C3D85E466.png" width="547" height="152" style="width:14.46cm;height:4.023cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005560000017C3D85E466.png" /></p>
-<p>In <strong>[4]</strong>, possiamo vedere che l&#x27;installazione del pacchetto <strong>[esm] [1-3]</strong> ha modificato il file <strong>[javascript/package.json]</strong>.</p>
-<p>Non abbiamo ancora finito. Affinché il modulo <strong>[esm]</strong> possa essere utilizzato da <strong>[node.js]</strong>, dobbiamo eseguirlo con l&#x27;argomento <strong>[-r esm]</strong>.</p>
-<p>Quindi modifichiamo la configurazione dell&#x27;estensione <strong>[Code Runner]</strong> in <strong>[VSCode]</strong>:</p>
-<p><img src="images/1000000000000623000003283CBE44C5.png" width="629" height="323" style="width:16.632cm;height:8.555cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000623000003283CBE44C5.png" /></p>
-<p><img src="images/1000000000000674000001DF96DD6E5D.png" width="578" height="168" style="width:15.289cm;height:4.433cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000674000001DF96DD6E5D.png" /></p>
-<p>In <strong>[11]</strong>, aggiungiamo l&#x27;argomento <strong>[-r esm]</strong> e salviamo (Ctrl-S) la configurazione.</p>
+<p>Riga 3: l&#x27;istruzione <strong>[import]</strong> non è stata compresa. Ciò è dovuto al fatto che la versione 10.15.1 di <strong>[node.js]</strong> utilizzata in questo corso (settembre 2019) non rispetta ancora lo standard ECMAScript per l’importazione di pacchetti denominati moduli. Nel 2019, <strong>[node.js]</strong> rispetta uno standard di moduli denominato CommonJS. L’integrazione dei moduli ECMAScript da parte di <strong>[node.js]</strong> è prevista per il 2020. Anche in questo caso, alcuni sviluppatori si sono messi all’opera e hanno realizzato pacchetti che consentono di utilizzare i moduli ES6 con <strong>[node.js]</strong> già da ora (2019).</p>
+<p>Utilizzeremo un pacchetto denominato <strong>[esm]</strong> (Moduli <strong>ECMAScript</strong>). Lo installiamo in un terminale del progetto <strong>[javascript]</strong>:</p>
+<p><img src="images/10000000000005560000017C3D85E466.png" width="547" height="152" style="width:14.46cm;height:4.022cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000005560000017C3D85E466.png" /></p>
+<p>In <strong>[4]</strong>, si nota che l’installazione del pacchetto <strong>[esm] [1-3]</strong> ha modificato il file <strong>[javascript/package.json]</strong>.</p>
+<p>Ma non è tutto. Affinché il modulo <strong>[esm]</strong> venga utilizzato da <strong>[node.js]</strong>, è necessario avviare quest’ultimo con l’argomento <strong>[-r esm]</strong>.</p>
+<p>Modifichiamo quindi la configurazione dell’estensione <strong>[Code Runner]</strong> di <strong>[VSCode]</strong>:</p>
+<p><img src="images/1000000000000623000003283CBE44C5.png" width="629" height="323" style="width:16.632cm;height:8.55cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000623000003283CBE44C5.png" /></p>
+<p><img src="images/1000000000000674000001DF96DD6E5D.png" width="578" height="167" style="width:15.289cm;height:4.429cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/1000000000000674000001DF96DD6E5D.png" /></p>
+<p>In <strong>[11]</strong>, aggiungiamo l’argomento <strong>[-r esm]</strong> e salviamo (Ctrl-S) la configurazione.</p>
 <p>Ora possiamo eseguire lo script <strong>[str-04]</strong>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// use of an external package to provide the sprintf function</span></span>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilizzo di un pacchetto esterno per disporre della funzione sprintf</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> { sprintf } </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;sprintf-js&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// chain</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// stringa</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> chaîne = </span><span style="color:#a31515">&quot;Introduction à Javascript par l&#x27;exemple&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// substr method</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// metodo substr</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.substr(3,2)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.substr(3, 2)));</span></span></span>
 </code></pre></div>
 
-<p><img src="images/10000000000007E30000010E2282F9EF.png" width="606" height="81" style="width:16.03cm;height:2.143cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007E30000010E2282F9EF.png" /></p>
-<p><a id="refheadingtoc2042353980233556"></a></p>
+<p><img src="images/10000000000007E30000010E2282F9EF.png" width="606" height="81" style="width:16.03cm;height:2.14cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000007E30000010E2282F9EF.png" /></p>
+<p><span id="refheadingtoc2042353980233556" name="refheadingtoc2042353980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="65-script-str-05">6.5. <span style="color: #4f81bd"><strong>script</strong> [str-05]</span></h2>
-<p>Ecco cosa dice la documentazione riguardo alla funzione <strong>[sprintf]</strong>:</p>
-<p><em>I segnaposto nella stringa di formato sono contrassegnati da % e sono seguiti da uno o più di questi elementi, in questo ordine:</em></p>
+<p>Ecco cosa dice la documentazione sulla funzione <strong>[sprintf]</strong>:</p>
+<p><em>I segnaposto nella stringa di formato sono contrassegnati dal simbolo % e sono seguiti da uno o più di questi elementi, in questo ordine:</em></p>
 <ul>
-  <li>Un numero facoltativo seguito dal segno $ che seleziona quale indice dell&#x27;argomento utilizzare per il valore. Se non specificato, gli argomenti saranno posizionati nello stesso ordine dei segnaposto nella stringa di input.
+  <li>Un numero facoltativo seguito dal segno $ che seleziona l’indice dell’argomento da utilizzare per il valore. Se non specificato, gli argomenti saranno disposti nello stesso ordine dei segnaposto nella stringa di input.
   </li>
-  <li>Un segno + opzionale che impone che il risultato sia preceduto da un segno più o meno per i valori numerici. Per impostazione predefinita, per i numeri negativi viene utilizzato solo il segno -.
+  <li>Un segno + opzionale che impone di anteporre al risultato un segno più o meno sui valori numerici. Per impostazione predefinita, sui numeri negativi viene utilizzato solo il segno -.
   </li>
-  <li>Un specificatore di riempimento opzionale che specifica quale carattere utilizzare per il riempimento (se specificato). I valori possibili sono 0 o qualsiasi altro carattere preceduto da un &#x27; (apice singolo). L&#x27;impostazione predefinita è il riempimento con spazi.
+  <li>Uno specificatore di riempimento opzionale che indica quale carattere utilizzare per il riempimento (se specificato). I valori possibili sono 0 o qualsiasi altro carattere preceduto da un &#x27; (apice singola). Per impostazione predefinita, il riempimento avviene con spazi.
   </li>
-  <li>Un segno - opzionale che fa sì che sprintf allinei a sinistra il risultato di questo segnaposto. L&#x27;impostazione predefinita è l&#x27;allineamento a destra del risultato.
+  <li>Un segno - opzionale, che fa sì che sprintf allinei a sinistra il risultato di questo segnaposto. Per impostazione predefinita, il risultato viene allineato a destra.
   </li>
-  <li>Un numero opzionale che specifica il numero di caratteri che il risultato deve contenere. Se il valore da restituire è più breve di questo numero, il risultato verrà riempito. Quando utilizzato con lo specificatore di tipo j (JSON), la lunghezza di riempimento specifica la dimensione della tabulazione utilizzata per l&#x27;indentazione.
+  <li>Un numero opzionale che indica quanti caratteri deve avere il risultato. Se il valore da restituire è più breve di questo numero, il risultato verrà riempito. Se utilizzato con il specificatore di tipo j (JSON), la lunghezza di riempimento specifica la dimensione del tabulatore utilizzata per l&#x27;indentazione.
   </li>
-  <li>Un modificatore di precisione opzionale, costituito da un . (punto) seguito da un numero, che specifica quante cifre devono essere visualizzate per i numeri in virgola mobile. Se utilizzato con il specificatore di tipo g, specifica il numero di cifre significative. Se utilizzato su una stringa, provoca il troncamento del risultato.
+  <li>Un modificatore di precisione opzionale, costituito da un . (punto) seguito da un numero, che indica quante cifre devono essere visualizzate per i numeri in virgola mobile. Se utilizzato con il specificatore di tipo g, specifica il numero di cifre significative. Se utilizzato su una stringa, provoca il troncamento del risultato.
   </li>
-  <li><i>Un specificatore di tipo che può essere uno qualsiasi dei seguenti:</i>
+  <li>Un specificatore di tipo che può assumere uno dei seguenti valori:
     <ul>
-      <li>% — produce un carattere % letterale
+      <li>% — restituisce il carattere letterale %
       </li>
-      <li>b — restituisce un numero intero in formato binario
+      <li>b — restituisce un numero intero come numero binario
       </li>
       <li>c — restituisce un numero intero come carattere con quel valore ASCII
       </li>
@@ -1054,56 +1056,56 @@
       </li>
       <li>u — restituisce un numero intero come numero decimale senza segno
       </li>
-      <li>f — restituisce un numero in virgola mobile così com&#x27;è; vedere le note sulla precisione sopra
+      <li>f — restituisce un valore float così com’è; si vedano le note sulla precisione riportate sopra
       </li>
-      <li>g — restituisce un numero in virgola mobile così com&#x27;è; vedere le note sulla precisione sopra
+      <li><i>g — restituisce un valore float così com&#x27;è; si vedano le note sulla precisione riportate sopra</i>
       </li>
-      <li>o — restituisce un numero intero come numero ottale
+      <li>o — restituisce un numero intero in formato ottale
       </li>
       <li>s — restituisce una stringa così com&#x27;è
       </li>
-      <li>t — restituisce vero o falso
+      <li>t — restituisce true o false
       </li>
-      <li><i>T — restituisce il tipo dell</i><a href="https://www.npmjs.com/package/sprintf-js#fn-1"><u><span style="color: #0563c1">&#x27;argomento1</span></u></a>
+      <li><i>T — restituisce il tipo </i><a href="https://www.npmjs.com/package/sprintf-js#fn-1"><u><span style="color: #0563c1">dell&#x27;argomento1</span></u></a>
       </li>
       <li>v — restituisce il valore primitivo dell&#x27;argomento specificato
       </li>
-      <li>x — restituisce un numero intero come numero esadecimale (minuscolo)
+      <li>x — restituisce un numero intero in formato esadecimale (minuscolo)
       </li>
-      <li>X — restituisce un numero intero come numero esadecimale (maiuscolo)
+      <li>X — restituisce un numero intero come numero esadecimale (in maiuscolo)
       </li>
-      <li>j — restituisce un oggetto o un array JavaScript come stringa codificata in JSON
+      <li>j — restituisce un oggetto o un array JavaScript come stringa codificata in formato JSON
       </li>
     </ul>
   </li>
 </ul>
 
 <p>Lo script <strong>[script-05]</strong> implementa alcuni di questi formati:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// use of an external package to provide the sprintf function</span></span>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilizzo di un pacchetto esterno per disporre della funzione sprintf</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> { sprintf } </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;sprintf-js&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// chain</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// stringa</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> chaîne = </span><span style="color:#a31515">&quot;Javascript&quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// character strings</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// stringhe di caratteri</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s, %%s]</span><span style="color:#a31515">=&gt;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s, %%20s]</span><span style="color:#a31515">=&gt;</span><span style="font-weight:bold;color:#a31515">[%20s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s, %%-20s]</span><span style="color:#a31515">=&gt;</span><span style="font-weight:bold;color:#a31515">[%-20s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// integers</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// interi</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%d, %%d]</span><span style="color:#a31515">=&gt;</span><span style="font-weight:bold;color:#a31515">[%d]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, 10, 10));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%d, %%4d]</span><span style="color:#a31515">=&gt;</span><span style="font-weight:bold;color:#a31515">[%4d]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, 10, 10));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%d, %%-4d]</span><span style="color:#a31515">=&gt;</span><span style="font-weight:bold;color:#a31515">[%-4d]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, 10, 10));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%d, %%04d]</span><span style="color:#a31515">=&gt;</span><span style="font-weight:bold;color:#a31515">[%04d]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, 10, 10));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// real</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// numeri reali</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%f, %%f]</span><span style="color:#a31515">=&gt;</span><span style="font-weight:bold;color:#a31515">[%f]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, -10.5, -10.5));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%f, %%10.2f]</span><span style="color:#a31515">=&gt;</span><span style="font-weight:bold;color:#a31515">[%10.2f]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, -10.5, -10.5));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%f, %%-10.2f]</span><span style="color:#a31515">=&gt;</span><span style="font-weight:bold;color:#a31515">[%-10.2f]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, -10.5, -10.5));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%f, %%010.3f]</span><span style="color:#a31515">=&gt;</span><span style="font-weight:bold;color:#a31515">[%010.3f]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, -10.5, -10.5));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">// json</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;personne (%%j)=%j&quot;</span><span style="color:#000000">, { nom: </span><span style="color:#a31515">&quot;mathieu&quot;</span><span style="color:#000000">, âge: 34 }));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// type</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// tipo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;type personne (%%T)=%T&quot;</span><span style="color:#000000">, { nom: </span><span style="color:#a31515">&quot;mathieu&quot;</span><span style="color:#000000">, âge: 34 }));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// boolean</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// booleano</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;booléen (%%t)=%t&quot;</span><span style="color:#000000">, 4 === 4));</span></span></span>
 </code></pre></div>
 
@@ -1126,48 +1128,48 @@
 <span class="odt-code-line"><span class="odt-code-line-content">booléen (%t)=true</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc2042373980233556"></a></p>
+<p><span id="refheadingtoc2042373980233556" name="refheadingtoc2042373980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="66-script-str-06">6.6. <span style="color: #4f81bd"><strong>script</strong> [str-06]</span></h2>
-<p>Lo script <strong>[str-06]</strong> illustra alcuni metodi della classe <strong>[String]</strong> che possono essere utilizzati anche sul tipo <strong>[string]</strong>:</p>
-<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// use of an external package to provide the sprintf function</span></span>
+<p>Lo script <strong>[str-06]</strong> presenta alcuni metodi della classe <strong>[String]</strong> utilizzabili anche sul tipo <strong>[string]</strong>:</p>
+<div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-python">
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilizzo di un pacchetto esterno per disporre della funzione sprintf</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">import</span><span style="color:#000000"> { sprintf } </span><span style="color:#0000ff">from</span><span style="color:#000000"> </span><span style="color:#a31515">&#x27;sprintf-js&#x27;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// chain</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// stringa</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> chaîne = </span><span style="color:#a31515">&quot;  Introduction à Javascript &quot;</span><span style="color:#000000">;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// a few methods</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// substr(10,2): 2 characters starting from number 10</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// alcuni metodi</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// substr(10,2): 2 caratteri a partire dal n. 10</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.substr(10,2)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.substr(10, 2)));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// trim: eliminates blanks at the beginning and end of a chain (blank=b \t \r \n \f)</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// trim: rimozione degli spazi all&#x27;inizio e alla fine della stringa (spazio=\b \t \r \n \f)</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.trim()=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.trim()));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// toLowerCase: transformation to lower case</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// toLowerCase: conversione in minuscolo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.toLowerCase=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.toLowerCase()));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// toUpperCase: transformation into uppercase letters</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// toUpperCase: conversione in maiuscolo</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.toUpperCase=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.toUpperCase()));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// indexOf: position of a searched  string within the string, -1 if the substring doesn&#x27;t exist</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// indexOf: posizione di una string a ricercata nella stringa, -1 se la sottostringa non esiste</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.indexOf(&#x27;Java&#x27;)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.indexOf(</span><span style="color:#a31515">&#x27;Java&#x27;</span><span style="color:#000000">)));</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.trim().indexOf(&#x27;abcd&#x27;)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.indexOf(</span><span style="color:#a31515">&#x27;abcd&#x27;</span><span style="color:#000000">)));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// includes: true if the string searched for is in the string</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// includes: vero se la stringa cercata è presente nella stringa</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.includes(&#x27;Java&#x27;)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.includes(</span><span style="color:#a31515">&#x27;Java&#x27;</span><span style="color:#000000">)));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// length: string length - not a method but a property</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// length: lunghezza della stringa - non è un metodo ma una proprietà</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.length=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.length));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// slice (7,10): strings of characters 7 to 9</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// slice (7,10): stringa composta dai caratteri dal n. 7 al n. 9</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.slice(7,10)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.slice(7, 10)));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// match: searches for an expression in the string - this expression can be a regular expression</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// /intro/i: regular expression designating the string [intro] in upper or lower case</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// returns the string found</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// match: cerca un&#x27;espressione nella stringa - tale espressione può essere un&#x27;espressione regolare</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// /intro/i: espressione regolare che indica la stringa [intro] in maiuscolo o minuscolo</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// restituisce la stringa trovata</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.match(/intro/i)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.match(</span><span style="color:#a31515">/intro/</span><span style="color:#0000ff">i</span><span style="color:#000000">)));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// replace: replaces string1 with string2 in string</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// replaces the 1st occurrence of i with x</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// sostituisci: sostituisce stringa1 con stringa2 nella stringa</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// sostituisce la prima occorrenza di i con x</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.replace(&#x27;i&#x27;,&#x27;x&#x27;)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.replace(</span><span style="color:#a31515">&#x27;i&#x27;</span><span style="color:#000000">, </span><span style="color:#a31515">&#x27;x&#x27;</span><span style="color:#000000">)));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// replaces all occurrences of i with x</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// /i/g is a regular expression designating all (g) occurrences of i</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// sostituisce tutte le occorrenze di i con x</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// /i/g è un&#x27;espressione regolare che indica tutte (g) le occorrenze di i</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.replace(/i/g,&#x27;x&#x27;)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.replace(</span><span style="color:#a31515">/i/</span><span style="color:#0000ff">g</span><span style="color:#000000">, </span><span style="color:#a31515">&#x27;x&#x27;</span><span style="color:#000000">)));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// split: splits the string into words separated by the split parameter</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// renders the table of these words</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// /\s*/ : words separated by 0 or more spaces</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// split: divide la stringa in parole separate dal parametro di divisione</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// restituisce l&#x27;array di queste parole</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// /\s*/: parole separate da zero o più spazi</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.split(/\\s*/)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.split(</span><span style="color:#a31515">/\s*/</span><span style="color:#000000">)));</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// /\s+/ : words separated by one or more spaces</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// /\s+/: parole separate da uno o più spazi</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(sprintf(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">.split(/\\s+/)=</span><span style="font-weight:bold;color:#a31515">[%s]</span><span style="color:#a31515">&quot;</span><span style="color:#000000">, chaîne, chaîne.split(</span><span style="color:#a31515">/\s+/</span><span style="color:#000000">)));</span></span></span>
 </code></pre></div>
 

@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -330,14 +332,14 @@
   
   
     <li class="md-nav__item">
-      <a href="configurazione-di-un-ambiente-di-sviluppo.html" class="md-nav__link">
+      <a href="installazione-di-un-ambiente-di-lavoro.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    2. Configurazione di un ambiente di sviluppo
+    2. Installazione di un ambiente di lavoro
   
 
     
@@ -357,14 +359,14 @@
   
   
     <li class="md-nav__item">
-      <a href="nozioni-di-base-su-javascript.html" class="md-nav__link">
+      <a href="le-basi-di-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    3. Nozioni di base su JavaScript
+    3. Le basi di JavaScript
   
 
     
@@ -384,14 +386,14 @@
   
   
     <li class="md-nav__item">
-      <a href="tabelle.html" class="md-nav__link">
+      <a href="le-tabelle.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Tabelle
+    4. Le tabelle
   
 
     
@@ -411,14 +413,14 @@
   
   
     <li class="md-nav__item">
-      <a href="oggetti-letterali.html" class="md-nav__link">
+      <a href="gli-oggetti-letterali.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    5. Oggetti letterali
+    5. Gli oggetti letterali
   
 
     
@@ -438,14 +440,14 @@
   
   
     <li class="md-nav__item">
-      <a href="stringhe.html" class="md-nav__link">
+      <a href="le-stringhe.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Stringhe
+    6. Le stringhe
   
 
     
@@ -648,14 +650,14 @@
   
   
     <li class="md-nav__item">
-      <a href="moduli-es6.html" class="md-nav__link">
+      <a href="i-moduli-es6.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    10. Moduli ES6
+    10. I moduli ES6
   
 
     
@@ -702,14 +704,14 @@
   
   
     <li class="md-nav__item">
-      <a href="funzioni-http-di-javascript.html" class="md-nav__link">
+      <a href="le-funzioni-http-di-javascript.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    12. Funzioni HTTP di JavaScript
+    12. Le funzioni HTTP di JavaScript
   
 
     
@@ -729,14 +731,14 @@
   
   
     <li class="md-nav__item">
-      <a href="classi.html" class="md-nav__link">
+      <a href="le-classi.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    13. Classi
+    13. Le classi
   
 
     
@@ -756,14 +758,14 @@
   
   
     <li class="md-nav__item">
-      <a href="client-http-javascript-del-servizio-di-calcolo-delle-imposte.html" class="md-nav__link">
+      <a href="clienti-http-javascript-del-servizio-di-calcolo-delle-imposte.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    14. Client HTTP JavaScript del servizio di calcolo delle imposte
+    14. Clienti HTTP Javascript del servizio di calcolo delle imposte
   
 
     
@@ -796,12 +798,12 @@
   
 
 
-<p><a id="refheadingtoc2042413980233556"></a></p>
+<p><span id="refheadingtoc2042413980233556" name="refheadingtoc2042413980233556" class="odt-bookmark-anchor"></span></p>
 <h1 id="8-le-funzioni">8. <span style="color: #365f91">Le funzioni</span></h1>
-<p><img src="images/10000000000000E0000000E3B1A0C324.png" width="90" height="91" style="width:2.371cm;height:2.402cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E0000000E3B1A0C324.png" /></p>
-<p><a id="refheadingtoc2042433980233556"></a></p>
+<p><img src="images/10000000000000E0000000E3B1A0C324.png" width="90" height="91" style="width:2.371cm;height:2.401cm;" alt="Image" class="odt-zoomable" data-zoom-src="images/10000000000000E0000000E3B1A0C324.png" /></p>
+<p><span id="refheadingtoc2042433980233556" name="refheadingtoc2042433980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="81-script-func-01">8.1. <span style="color: #4f81bd">script [func-01]</span></h2>
-<p>Lo script esamina come i parametri vengono passati a una funzione:</p>
+<p>Lo script si concentra sulla modalità di passaggio dei parametri di una funzione:</p>
 <ul>
   <li>passaggio per valore per numeri, stringhe e valori booleani;
   </li>
@@ -810,65 +812,65 @@
 </ul>
 
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// how to pass function parameters</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// -----------------------nombre - passing by value</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// modalità di passaggio dei parametri di una funzione</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// -----------------------numero - passaggio per valore</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> doSomethingWithNumber(param) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  param++;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[param inside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param, </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[type]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (param), </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[passage par référence]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param === count);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// call code</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// codice di chiamata</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">let</span><span style="color:#000000"> count = 10;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">doSomethingWithNumber(count);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[count outside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, count);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// --------------------- chain - passing by value</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// --------------------- stringa - passaggio per valore</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> doSomethingWithString(param) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  param += </span><span style="color:#a31515">&quot; xyz&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[param inside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param, </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[type]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (param), </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[passage par référence]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param === text);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// call code</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// codice di chiamata</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">let</span><span style="color:#000000"> text = </span><span style="color:#a31515">&quot;abcd&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">doSomethingWithString(text);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[text outside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, text);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// --------------------- Boolean - passing by value</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// --------------------- booleano - passaggio per valore</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> doSomethingWithBoolean(param) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  param = !param;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[param inside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param, </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[type]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (param), </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[passage par référence]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param === bool);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// call code</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// codice di chiamata</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">let</span><span style="color:#000000"> bool = </span><span style="color:#0000ff">true</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">doSomethingWithBoolean(bool);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;bool </span><span style="font-weight:bold;color:#a31515">[outside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, bool);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// --------------------- table - passage by reference</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// --------------------- array - passaggio per riferimento</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> doSomethingWithArray(param) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  param.push(1000);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[param inside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param, </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[type]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (param), </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[passage par référence]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param === tab);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// call code</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// codice di chiamata</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> tab = </span><span style="font-weight:bold;color:#000000">[10, 20, 30]</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">doSomethingWithArray(tab);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[tab outside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, tab);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// --------------------- object - passing by reference</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// --------------------- oggetto - passaggio per riferimento</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> doSomethingWithObject(param) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  param.unePropriétéNouvelle = </span><span style="color:#a31515">&quot;xyz&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[param inside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param, </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[type]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (param), </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[passage par référence]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param === obj);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// call code</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// codice di chiamata</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> obj = </span><span style="font-weight:bold;color:#000000">[10, 20, 30]</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">doSomethingWithObject(obj);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[obj outside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, obj);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// --------------------- function - pass by reference</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// --------------------- funzione - passaggio per riferimento</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> doSomethingWithFunction(param) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// a rather bizarre thing that works</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// una cosa piuttosto strana che però funziona</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  param.unePropriétéNouvelle = </span><span style="color:#a31515">&quot;xyz&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[param inside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param, </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[type]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (param), </span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[passage par référence]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, param === f);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// call code</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// codice di chiamata</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span><span style="color:#000000"> f = x =&gt; x + 4;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">doSomethingWithFunction(f);</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(</span><span style="color:#a31515">&quot;</span><span style="font-weight:bold;color:#a31515">[f outside function]</span><span style="color:#a31515">=&quot;</span><span style="color:#000000">, f, f.unePropriétéNouvelle, </span><span style="color:#0000ff">typeof</span><span style="color:#000000"> (f));</span></span></span>
@@ -891,32 +893,32 @@
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold">[f outside function]</span>= x =&gt; x + 4 xyz function</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc2042453980233556"></a></p>
+<p><span id="refheadingtoc2042453980233556" name="refheadingtoc2042453980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="82-script-func-02">8.2. <span style="color: #4f81bd">script [func-02]</span></h2>
-<p>Lo script seguente mostra che il tipo <strong>[funzione]</strong> è un tipo di dati come qualsiasi altro e che una variabile può avere questo tipo. Mostra inoltre due modi per definire una funzione:</p>
+<p>Lo script seguente mostra che il tipo <strong>[function]</strong> è un tipo di dati come un altro e che una variabile può avere questo tipo. Mostra inoltre due modi per definire una funzione:</p>
 <ul>
-  <li>uno utilizzando la parola chiave<b> [funzione]</b>;
+  <li>uno con la parola chiave <b>[function]</b>;
   </li>
-  <li>l&#x27;altro utilizzando la notazione &quot;freccia&quot; =&gt;;
+  <li>l’altro con la notazione «freccia» =&gt;;
   </li>
 </ul>
 
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// you can assign a function to a variable</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// è possibile assegnare una funzione a una variabile</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span> variable1 = <span style="color:#0000ff">function</span> (a, b) {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">  return</span> a + b;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">};</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(&quot;typeof(variable1)=&quot;, <span style="color:#0000ff">typeof</span> (variable1));</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// the variable can then be used as a function</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// la variabile può quindi essere utilizzata come una funzione</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(&quot;variable1(10,12)=&quot;, variable1(10, 12));</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// the function can be defined using the notation =&gt;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// la definizione della funzione può essere effettuata con la notazione =&gt;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span> variable2 = (a, b, c) =&gt; {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">  return</span> a - b + c;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">};</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(&quot;variable2(10,12,14)=&quot;, variable2(10, 12, 14));</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// braces can be omitted if there is only one expression in the function code</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// this expression is then the return value of the</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// è possibile omettere le parentesi graffe se nel codice della funzione è presente una sola espressione</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// tale espressione costituisce quindi il valore di ritorno della funzione</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">const</span> variable3 = (a, b, c) =&gt; a + b + c;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(&quot;variable3(10,12,14)=&quot;, variable3(10, 12, 14));</span></span>
 </code></pre></div>
@@ -930,33 +932,33 @@
 <span class="odt-code-line"><span class="odt-code-line-content">variable3(10,12,14)= 36</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc2042473980233556"></a></p>
+<p><span id="refheadingtoc2042473980233556" name="refheadingtoc2042473980233556" class="odt-bookmark-anchor"></span></p>
 <h2 id="83-script-func-03">8.3. <span style="color: #4f81bd">script [func-03]</span></h2>
-<p>Questo script mostra come passare una funzione come parametro a un&#x27;altra funzione. Questa tecnica è ampiamente utilizzata nei framework JavaScript.</p>
+<p>Questo script illustra la possibilità di passare una funzione come parametro a un’altra funzione. Questa tecnica è ampiamente utilizzata nei framework JavaScript.</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// function parameters can be of type [function]</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// function f1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// i parametri di una funzione possono essere di tipo [fonction]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// funzione f1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> f1(param1, param2) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">return</span><span style="color:#000000"> param1 + param2 + 10;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// function f2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// funzione f2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> f2(param1, param2) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">return</span><span style="color:#000000"> param1 + param2 + 20;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// function g with a function f as parameter</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// funzione g con la funzione f come parametro</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> g(param1, param2, f) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">return</span><span style="color:#000000"> f(param1, param2) + 100;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// uses of g</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// utilizzi di g</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(g(0, 10, f1));</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(g(0, 10, f2));</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// the function-type effective parameter can be passed directly - form 1</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// il parametro effettivo di tipo funzione può essere passato direttamente - forma 1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">console.log(g(0, 10, (param1, param2) =&gt; {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">return</span><span style="color:#000000"> param1 + param2 + 30;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}));</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// the function-type effective parameter can be passed directly - form 2</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// il parametro effettivo di tipo funzione può essere passato direttamente - forma 2</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">console.log(g(0, 10, </span><span style="color:#0000ff">function</span><span style="color:#000000"> (param1, param2) {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">return</span><span style="color:#000000"> param1 + param2 + 40;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}));</span></span>
@@ -971,91 +973,91 @@
 <span class="odt-code-line"><span class="odt-code-line-content">150</span></span>
 </code></pre></div>
 
-<p><a id="refheadingtoc259303196815120"></a></p>
+<p><span id="refheadingtoc259303196815120" name="refheadingtoc259303196815120" class="odt-bookmark-anchor"></span></p>
 <h2 id="84-script-func-04">8.4. <span style="color: #4f81bd">script [func-04]</span></h2>
-<p>Il seguente script dimostra che una funzione JavaScript può comportarsi come una classe:</p>
+<p>Lo script seguente mostra che una funzione JavaScript può comportarsi come una classe:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// a function can be used as an object</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// an empty shell</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// una funzione può essere utilizzata come oggetto</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// un guscio vuoto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> f() {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// to which external properties are attributed</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// a cui vengono assegnate proprietà dall&#x27;esterno</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">f.prop1 = </span><span style="color:#a31515">&quot;val1&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">f.show = </span><span style="color:#0000ff">function</span><span style="color:#000000"> () {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#0000ff">this</span><span style="color:#000000">.prop1);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// use of f</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// uso di f</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">f.show();</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// a function g operating as a class</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// una funzione g che funziona come una classe</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> g() {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">this</span><span style="color:#000000">.prop2 = </span><span style="color:#a31515">&quot;val2&quot;</span><span style="color:#000000">;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">this</span><span style="color:#000000">.show = </span><span style="color:#0000ff">function</span><span style="color:#000000"> () {</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span><span style="color:#0000ff">this</span><span style="color:#000000">.prop2);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  }</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// instantiate the function with [new]</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// istanziazione della funzione con [new]</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">new</span><span style="color:#000000"> g().show();</span></span></span>
 </code></pre></div>
 
 <p><strong>Commenti</strong></p>
 <ul>
-  <li>righe 5–7: il corpo della funzione f non definisce alcuna proprietà;
+  <li>righe 5-7: il corpo della funzione f non definisce alcuna proprietà;
   </li>
-  <li>righe 9–12: le proprietà vengono assegnate alla funzione f dall&#x27;esterno;
+  <li>righe 9-12: si assegnano proprietà alla funzione f dall’esterno;
   </li>
-  <li>riga 14: uso della funzione (oggetto) f. Si noti che non scriviamo <b>[f()] </b>ma semplicemente <b>[f]</b>. Questa è la notazione per un oggetto;
+  <li>riga 14: utilizzo della funzione (oggetto) f. Si noti che non si scrive <b>[f()] </b>ma semplicemente <b>[f]</b>. Si tratta della notazione di un oggetto;
   </li>
-  <li>righe 17–22: definiamo una funzione <b>[g] </b>come se fosse una classe con proprietà e metodi;
+  <li>righe 17-22: si definisce una funzione <b>[g] </b>come se fosse una classe con proprietà e metodi;
   </li>
   <li>riga 24: la funzione <b>[g] </b>viene istanziata da <b>[new g()]</b>;
   </li>
 </ul>
 
-<p><strong>Risultati dell&#x27;esecuzione</strong></p>
+<p><strong>Risultati dell’esecuzione</strong></p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-text">
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="font-weight:bold;color:#316bcd">[Running]</span><span style="color:#a31515"> C:\myprograms\laragon-lite\bin\nodejs\node-v10\node.exe -r esm &quot;c:\Data\st-2019\dev\es6\javascript\classes\class-00.js&quot;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">val1</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">val2</span></span>
 </code></pre></div>
 
-<p>ES6 ha introdotto il concetto di classi, che ora ci permette di evitare l&#x27;uso delle funzioni per creare classi.</p>
-<p><a id="refheadingtoc5458671626043720"></a></p>
+<p>ES6 ha introdotto il concetto di classe, che ora ci permette di evitare di ricorrere alle funzioni per ottenere delle classi.</p>
+<p><span id="refheadingtoc5458671626043720" name="refheadingtoc5458671626043720" class="odt-bookmark-anchor"></span></p>
 <h2 id="85-script-func-05">8.5. <span style="color: #4f81bd">script [func-05]</span></h2>
-<p>Lo script [func-05] illustra l&#x27;uso di un operatore chiamato [operatore rest]:</p>
+<p>Lo script [func-05] mostra l’uso di un operatore denominato [rest operator]:</p>
 <div class="odt-code-rich" data-linenums="true" style="counter-reset: odtline 0;"><pre><code class="language-javascript">
-<span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#a31515">&#x27;use strict&#x27;;</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// rest operator</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">&#x27;use strict&#x27;;</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// operatore resto</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#0000ff">function</span><span style="color:#000000"> f(arg1, ...otherArgs) {</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// 1st argument</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// primo argomento</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  console.log(</span><span style="color:#a31515">&quot;arg1=&quot;</span><span style="color:#000000">, arg1);</span></span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// other arguments</span></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">  <span style="color:#000000">// gli altri argomenti</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">  </span><span style="color:#0000ff">let</span><span style="color:#000000"> i = 0;</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  otherArgs.forEach(element =&gt; {</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">    console.log(</span><span style="color:#a31515">&quot;otherArguments[&quot;</span><span style="color:#000000">, i, </span><span style="color:#a31515">&quot;]=&quot;</span><span style="color:#000000">, element);</span></span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">    i++;</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">  });</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content">}</span></span>
-<span class="odt-code-line"><span class="odt-code-line-content"> </span></span>
-<span class="odt-code-line"><span class="odt-code-line-content">// call</span></span>
+<span class="odt-code-line"><span class="odt-code-line-content"></span></span>
+<span class="odt-code-line"><span class="odt-code-line-content">// chiamata</span></span>
 <span class="odt-code-line"><span class="odt-code-line-content"><span style="color:#000000">f(1, </span><span style="color:#a31515">&quot;deux&quot;</span><span style="color:#000000">, </span><span style="color:#a31515">&quot;trois&quot;</span><span style="color:#000000">, { x: 2, y: 3 })</span></span></span>
 </code></pre></div>
 
 <ul>
-  <li>riga 3: la notazione [...otherArgs] significa che con una chiamata della forma f(param1, param2, param3), avremo la riga 3:
+  <li>riga 3: la notazione [...otherArgs] fa sì che con una chiamata del tipo f(param1, param2, param3) si ottenga la riga 3:
     <ul>
       <li>arg1=param1
       </li>
-      <li>otherArgs = [param2, param3]. [otherArgs] è quindi un array che raccoglie tutti i parametri effettivi passati dopo [param1];
+      <li>otherArgs=[param2, param3]. [otherArgs] è quindi un array che raccoglie tutti i parametri effettivi passati dopo [param1];
       </li>
     </ul>
   </li>
 </ul>
 
-<p>I risultati dell&#x27;applicazione sono i seguenti:</p>
+<p>I risultati dell’applicazione sono i seguenti:</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1">1</a></span>
 <span class="normal"><a href="#__codelineno-0-2">2</a></span>
 <span class="normal"><a href="#__codelineno-0-3">3</a></span>

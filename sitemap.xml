@@ -2,62 +2,62 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://stahe.github.io/it-ecmascript6-oct-2019/index.html</loc>
-         <lastmod>2026-05-10</lastmod>
+         <lastmod>2026-06-28</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/classi.html</loc>
-         <lastmod>2026-05-10</lastmod>
-    </url>
-    <url>
-         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/client-http-javascript-del-servizio-di-calcolo-delle-imposte.html</loc>
-         <lastmod>2026-05-10</lastmod>
-    </url>
-    <url>
-         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/configurazione-di-un-ambiente-di-sviluppo.html</loc>
-         <lastmod>2026-05-10</lastmod>
+         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/clienti-http-javascript-del-servizio-di-calcolo-delle-imposte.html</loc>
+         <lastmod>2026-06-28</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-ecmascript6-oct-2019/errori-ed-eccezioni.html</loc>
-         <lastmod>2026-05-10</lastmod>
+         <lastmod>2026-06-28</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-ecmascript6-oct-2019/espressioni-regolari.html</loc>
-         <lastmod>2026-05-10</lastmod>
+         <lastmod>2026-06-28</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/funzioni-http-di-javascript.html</loc>
-         <lastmod>2026-05-10</lastmod>
+         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/gli-oggetti-letterali.html</loc>
+         <lastmod>2026-06-28</lastmod>
+    </url>
+    <url>
+         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/i-moduli-es6.html</loc>
+         <lastmod>2026-06-28</lastmod>
+    </url>
+    <url>
+         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/installazione-di-un-ambiente-di-lavoro.html</loc>
+         <lastmod>2026-06-28</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-ecmascript6-oct-2019/introduzione-al-linguaggio-ecmascript-6.html</loc>
-         <lastmod>2026-05-10</lastmod>
+         <lastmod>2026-06-28</lastmod>
+    </url>
+    <url>
+         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/le-basi-di-javascript.html</loc>
+         <lastmod>2026-06-28</lastmod>
+    </url>
+    <url>
+         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/le-classi.html</loc>
+         <lastmod>2026-06-28</lastmod>
+    </url>
+    <url>
+         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/le-funzioni-http-di-javascript.html</loc>
+         <lastmod>2026-06-28</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-ecmascript6-oct-2019/le-funzioni.html</loc>
-         <lastmod>2026-05-10</lastmod>
+         <lastmod>2026-06-28</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/moduli-es6.html</loc>
-         <lastmod>2026-05-10</lastmod>
+         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/le-stringhe.html</loc>
+         <lastmod>2026-06-28</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/nozioni-di-base-su-javascript.html</loc>
-         <lastmod>2026-05-10</lastmod>
-    </url>
-    <url>
-         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/oggetti-letterali.html</loc>
-         <lastmod>2026-05-10</lastmod>
+         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/le-tabelle.html</loc>
+         <lastmod>2026-06-28</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/it-ecmascript6-oct-2019/programmazione-event-driven-e-funzioni-asincrone.html</loc>
-         <lastmod>2026-05-10</lastmod>
-    </url>
-    <url>
-         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/stringhe.html</loc>
-         <lastmod>2026-05-10</lastmod>
-    </url>
-    <url>
-         <loc>https://stahe.github.io/it-ecmascript6-oct-2019/tabelle.html</loc>
-         <lastmod>2026-05-10</lastmod>
+         <lastmod>2026-06-28</lastmod>
     </url>
 </urlset>
